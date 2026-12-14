@@ -1,0 +1,9 @@
+Model,CV,En_iyi_ayar,sn
+Baseline,1.618,{'m': DummyRegressor()},2
+Ridge,1.463,{'alpha': 1},0
+KNN,1.454,"{'n_neighbors': 15, 'weights': 'distance'}",1
+SVR (RBF),1.406,"{'C': 1, 'epsilon': 0.5}",1
+Random Forest,1.386,"{'max_depth': 8, 'min_samples_leaf': 1}",13
+Extra Trees,1.392,"{'max_depth': None, 'min_samples_leaf': 5}",8
+Gradient Boosting (Hist),1.387,"{'learning_rate': 0.1, 'max_depth': 3, 'min_samples_leaf': 20}",3
+ANN (MLP),1.436,"{'alpha': 1, 'hidden_layer_sizes': (32,)}",21
