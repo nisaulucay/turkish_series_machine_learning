@@ -10,7 +10,7 @@ Tek veri kümesi, üç problem:
 
 ## Veri kaynağı
 **Turkish TV Series** (IMDb'den derlenmiş, 2128 dizi, 103 sütun), Kaggle, yazar: Emre Okcular.
-Kaggle bağlantısı: `<BURAYA KAGGLE SAYFASININ LİNKİNİ YAPIŞTIR>`
+Kaggle bağlantısı: `https://www.kaggle.com/datasets/emreokcular/turkish-tv-series`
 
 Veri dosyası bu depoya **eklenmemiştir** (lisans nedeniyle). Kaggle'dan indirip `turkish_tvseries.csv` adıyla `data/` klasörüne koyun.
 
