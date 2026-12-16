@@ -1,5 +1,6 @@
 """Ortak veri hazırlama ve ön işleme (BMM4111 Dönem Ödevi).
 Kaynak veri: IMDb'den derlenmiş "Turkish TV Series" (Kaggle, Emre Okcular)."""
+import os
 import numpy as np, pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
@@ -7,7 +8,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardScaler
 
 SEED = 42
-DATA = "/home/claude/tv/turkish_tvseries.csv"
+DATA = next((p for p in ["data/turkish_tvseries.csv", "turkish_tvseries.csv"] if os.path.exists(p)), "data/turkish_tvseries.csv")
 
 
 def load_clean():
