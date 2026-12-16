@@ -16,6 +16,7 @@ Veri dosyası bu depoya **eklenmemiştir** (lisans nedeniyle). Kaggle'dan indiri
 
 ## Çalıştırma
 **Google Colab:** `BMM4111_ML_Odev.ipynb` dosyasını Colab'de açın, `Runtime > Run all` deyin. Dosya bulunamazsa açılan pencereden `turkish_tvseries.csv` yüklenir.
+**Colab Linki:** https://colab.research.google.com/drive/15pWaJs6Kj6P9MWc-iTJzkquBEzdzxUzE?usp=sharing
 
 **Yerelde:**
 ```bash
