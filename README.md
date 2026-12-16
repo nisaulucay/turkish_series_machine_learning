@@ -12,7 +12,6 @@ Tek veri kümesi, üç problem:
 **Turkish TV Series** (IMDb'den derlenmiş, 2128 dizi, 103 sütun), Kaggle, yazar: Emre Okcular.
 Kaggle bağlantısı: `https://www.kaggle.com/datasets/emreokcular/turkish-tv-series`
 
-Veri dosyası bu depoya **eklenmemiştir** (lisans nedeniyle). Kaggle'dan indirip `turkish_tvseries.csv` adıyla `data/` klasörüne koyun.
 
 ## Çalıştırma
 **Google Colab:** `BMM4111_ML_Odev.ipynb` dosyasını Colab'de açın, `Runtime > Run all` deyin. Dosya bulunamazsa açılan pencereden `turkish_tvseries.csv` yüklenir.
